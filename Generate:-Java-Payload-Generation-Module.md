@@ -12,7 +12,9 @@ Click 'Run' button to generate a base64 data
 generate a only JDK hessian deserialization chain. SwingLazy + BCEL + Execute Bytecode
 <img width="2466" alt="image" src="https://github.com/user-attachments/assets/0986d4d3-f04d-457e-b153-66aeafeccf30" />
 
-## BytecodePayload: bytecode data
+## BytecodePayload
+
+generate a evil bytecode
 
 <img width="1728" alt="image" src="https://github.com/user-attachments/assets/44dd4272-4756-4880-bcb5-7f9ba79cf981" />
 
